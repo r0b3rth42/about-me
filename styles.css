@@ -1,0 +1,48 @@
+
+body{
+    margin: 5em;
+}
+
+label{
+    font-weight: bold;
+}
+
+.chips-list{
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+}
+
+.chip {
+    background-color: #e0f7fa;
+    color: #00796b;
+    padding: 8px 16px;
+    border-radius: 13px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: default;
+    transition: all 0.3s ease;
+    border: 1px solid #b2dfdb;
+}
+
+.chip:hover {
+    background-color: #b2dfdb;
+    transform: scale(1.05);
+}
+
+.chip:active{
+    transform: scale(0.95);
+}
+
+.adicionales {
+    display: grid;
+    grid-template-columns: 4fr;
+}
+
+.contenedor {
+    display: grid;
+    gap: 10px;
+}
